@@ -14,7 +14,7 @@ how a file system stores files. There are two ways to use it:
 | Name | Roll number |
 |------|-------------|
 | Hamdan |01-134242-078 |
-| |Mahad |01-134242-084
+| Mahad  |01-134242-084 |
 
 ## Features
 
