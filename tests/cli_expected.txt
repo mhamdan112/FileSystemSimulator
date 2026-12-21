@@ -1,0 +1,234 @@
+
+========================================
+         FILE SYSTEM SIMULATOR
+========================================
+ 1. Create File          10. Display Bitmap
+ 2. Write File           11. Disk Statistics
+ 3. Read File            12. Select Allocation Method
+ 4. Delete File          13. Change Directory
+ 5. Rename File          14. Remove Directory
+ 6. List Files           15. File Info (blocks used)
+ 7. Create Directory     16. Write Test Data (big file)
+ 8. List Directories     17. Compare Allocation Methods
+ 9. Display Disk          0. Exit
+========================================
+Current directory: /
+Enter choice: Enter directory name: Directory created successfully.
+
+========================================
+         FILE SYSTEM SIMULATOR
+========================================
+ 1. Create File          10. Display Bitmap
+ 2. Write File           11. Disk Statistics
+ 3. Read File            12. Select Allocation Method
+ 4. Delete File          13. Change Directory
+ 5. Rename File          14. Remove Directory
+ 6. List Files           15. File Info (blocks used)
+ 7. Create Directory     16. Write Test Data (big file)
+ 8. List Directories     17. Compare Allocation Methods
+ 9. Display Disk          0. Exit
+========================================
+Current directory: /
+Enter choice: Enter path (.. to go back): Now in /docs
+
+========================================
+         FILE SYSTEM SIMULATOR
+========================================
+ 1. Create File          10. Display Bitmap
+ 2. Write File           11. Disk Statistics
+ 3. Read File            12. Select Allocation Method
+ 4. Delete File          13. Change Directory
+ 5. Rename File          14. Remove Directory
+ 6. List Files           15. File Info (blocks used)
+ 7. Create Directory     16. Write Test Data (big file)
+ 8. List Directories     17. Compare Allocation Methods
+ 9. Display Disk          0. Exit
+========================================
+Current directory: /docs
+Enter choice: 
+1. Contiguous
+2. Linked
+3. Indexed
+Choice: Allocation method updated.
+
+========================================
+         FILE SYSTEM SIMULATOR
+========================================
+ 1. Create File          10. Display Bitmap
+ 2. Write File           11. Disk Statistics
+ 3. Read File            12. Select Allocation Method
+ 4. Delete File          13. Change Directory
+ 5. Rename File          14. Remove Directory
+ 6. List Files           15. File Info (blocks used)
+ 7. Create Directory     16. Write Test Data (big file)
+ 8. List Directories     17. Compare Allocation Methods
+ 9. Display Disk          0. Exit
+========================================
+Current directory: /docs
+Enter choice: Enter file name: File created successfully.
+
+========================================
+         FILE SYSTEM SIMULATOR
+========================================
+ 1. Create File          10. Display Bitmap
+ 2. Write File           11. Disk Statistics
+ 3. Read File            12. Select Allocation Method
+ 4. Delete File          13. Change Directory
+ 5. Rename File          14. Remove Directory
+ 6. List Files           15. File Info (blocks used)
+ 7. Create Directory     16. Write Test Data (big file)
+ 8. List Directories     17. Compare Allocation Methods
+ 9. Display Disk          0. Exit
+========================================
+Current directory: /docs
+Enter choice: Enter file name: Enter content: File written successfully.
+
+========================================
+         FILE SYSTEM SIMULATOR
+========================================
+ 1. Create File          10. Display Bitmap
+ 2. Write File           11. Disk Statistics
+ 3. Read File            12. Select Allocation Method
+ 4. Delete File          13. Change Directory
+ 5. Rename File          14. Remove Directory
+ 6. List Files           15. File Info (blocks used)
+ 7. Create Directory     16. Write Test Data (big file)
+ 8. List Directories     17. Compare Allocation Methods
+ 9. Display Disk          0. Exit
+========================================
+Current directory: /docs
+Enter choice: Enter file name: 
+File Content:
+Hello from the simulator
+
+========================================
+         FILE SYSTEM SIMULATOR
+========================================
+ 1. Create File          10. Display Bitmap
+ 2. Write File           11. Disk Statistics
+ 3. Read File            12. Select Allocation Method
+ 4. Delete File          13. Change Directory
+ 5. Rename File          14. Remove Directory
+ 6. List Files           15. File Info (blocks used)
+ 7. Create Directory     16. Write Test Data (big file)
+ 8. List Directories     17. Compare Allocation Methods
+ 9. Display Disk          0. Exit
+========================================
+Current directory: /docs
+Enter choice: Enter file name: File created successfully.
+
+========================================
+         FILE SYSTEM SIMULATOR
+========================================
+ 1. Create File          10. Display Bitmap
+ 2. Write File           11. Disk Statistics
+ 3. Read File            12. Select Allocation Method
+ 4. Delete File          13. Change Directory
+ 5. Rename File          14. Remove Directory
+ 6. List Files           15. File Info (blocks used)
+ 7. Create Directory     16. Write Test Data (big file)
+ 8. List Directories     17. Compare Allocation Methods
+ 9. Display Disk          0. Exit
+========================================
+Current directory: /docs
+Enter choice: Enter file name (must exist): How many blocks (1-100): File written successfully.
+
+========================================
+         FILE SYSTEM SIMULATOR
+========================================
+ 1. Create File          10. Display Bitmap
+ 2. Write File           11. Disk Statistics
+ 3. Read File            12. Select Allocation Method
+ 4. Delete File          13. Change Directory
+ 5. Rename File          14. Remove Directory
+ 6. List Files           15. File Info (blocks used)
+ 7. Create Directory     16. Write Test Data (big file)
+ 8. List Directories     17. Compare Allocation Methods
+ 9. Display Disk          0. Exit
+========================================
+Current directory: /docs
+Enter choice: Enter file name: 
+Path       : /docs/big.txt
+Size       : 2560 bytes
+Allocation : Linked
+Data blocks: 1 -> 2 -> 3 -> 4 -> 5
+
+========================================
+         FILE SYSTEM SIMULATOR
+========================================
+ 1. Create File          10. Display Bitmap
+ 2. Write File           11. Disk Statistics
+ 3. Read File            12. Select Allocation Method
+ 4. Delete File          13. Change Directory
+ 5. Rename File          14. Remove Directory
+ 6. List Files           15. File Info (blocks used)
+ 7. Create Directory     16. Write Test Data (big file)
+ 8. List Directories     17. Compare Allocation Methods
+ 9. Display Disk          0. Exit
+========================================
+Current directory: /docs
+Enter choice: 
+========== DISK STATISTICS ==========
+Total Blocks     : 100
+Used Blocks      : 6
+Free Blocks      : 94
+Largest Free Run : 94
+Block Size       : 512 bytes
+Total Storage    : 51200 bytes
+Utilization      : 6%
+Allocation       : Linked
+
+========================================
+         FILE SYSTEM SIMULATOR
+========================================
+ 1. Create File          10. Display Bitmap
+ 2. Write File           11. Disk Statistics
+ 3. Read File            12. Select Allocation Method
+ 4. Delete File          13. Change Directory
+ 5. Rename File          14. Remove Directory
+ 6. List Files           15. File Info (blocks used)
+ 7. Create Directory     16. Write Test Data (big file)
+ 8. List Directories     17. Compare Allocation Methods
+ 9. Display Disk          0. Exit
+========================================
+Current directory: /docs
+Enter choice: Enter path (.. to go back): Now in /
+
+========================================
+         FILE SYSTEM SIMULATOR
+========================================
+ 1. Create File          10. Display Bitmap
+ 2. Write File           11. Disk Statistics
+ 3. Read File            12. Select Allocation Method
+ 4. Delete File          13. Change Directory
+ 5. Rename File          14. Remove Directory
+ 6. List Files           15. File Info (blocks used)
+ 7. Create Directory     16. Write Test Data (big file)
+ 8. List Directories     17. Compare Allocation Methods
+ 9. Display Disk          0. Exit
+========================================
+Current directory: /
+Enter choice: 
+Workload: create 10 files of 9 blocks, delete every second one,
+then write one file of 25 blocks.
+
+Method       Free before  Largest run  Big file   Reads to reach last block
+Contiguous   55           19           Failed     -
+Linked       55           19           Stored     25
+Indexed      50           10           Stored     2
+
+========================================
+         FILE SYSTEM SIMULATOR
+========================================
+ 1. Create File          10. Display Bitmap
+ 2. Write File           11. Disk Statistics
+ 3. Read File            12. Select Allocation Method
+ 4. Delete File          13. Change Directory
+ 5. Rename File          14. Remove Directory
+ 6. List Files           15. File Info (blocks used)
+ 7. Create Directory     16. Write Test Data (big file)
+ 8. List Directories     17. Compare Allocation Methods
+ 9. Display Disk          0. Exit
+========================================
+Current directory: /
+Enter choice: Exiting File System Simulator.

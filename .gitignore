@@ -1,0 +1,5 @@
+fs_sim
+fs_gui
+test_core
+build/
+*.o
